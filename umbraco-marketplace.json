@@ -1,0 +1,22 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "AuthorDetails": {
+    "Name": "Webwonders",
+    "Description": "Webwonders is a digital agency and Umbraco Platinum Partner based in Eindhoven, the Netherlands.",
+    "Url": "https://www.webwonders.nl/",
+    "ImageUrl": "https://www.webwonders.nl/Images/logo/Webwonders icon.png",
+    "SyncContributorsFromRepository": true
+  },
+  "Category": "Developer Tools",
+  "Description": "SEO tools for Umbraco. IndexNow tells search engines such as Bing straight away when a page is published, unpublished or deleted, and serves the IndexNow key file. Sends from Production only.",
+  "IssueTrackerUrl": "https://github.com/WebwondersNL/Webwonders.Baseline.SEO/issues",
+  "DocumentationUrl": "https://github.com/WebwondersNL/Webwonders.Baseline.SEO#readme",
+  "LicenseTypes": [ "Free" ],
+  "PackageType": "Package",
+  "PackagesByAuthor": [],
+  "RelatedPackages": [],
+  "Screenshots": [],
+  "Tags": [ "Umbraco Cloud", "Umbraco", "SEO", "IndexNow", "Bing" ],
+  "Title": "Webwonders SEO",
+  "VersionDependencyMode": "SemVer"
+}

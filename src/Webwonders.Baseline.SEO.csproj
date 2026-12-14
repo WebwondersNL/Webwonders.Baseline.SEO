@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <StaticWebAssetBasePath>/</StaticWebAssetBasePath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Webwonders.Baseline.SEO</PackageId>
+    <Product>Webwonders.Baseline.SEO</Product>
+    <Title>Webwonders.Baseline.SEO</Title>
+    <Description>SEO tools for Umbraco. IndexNow tells search engines such as Bing straight away when a page is published, unpublished or deleted, and serves the IndexNow key file. Sends from Production only.</Description>
+    <Authors>Webwonders</Authors>
+    <Company>Webwonders</Company>
+    <ProjectUrl>https://github.com/WebwondersNL/Webwonders.Baseline.SEO</ProjectUrl>
+    <RepositoryUrl>https://github.com/WebwondersNL/Webwonders.Baseline.SEO</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>webwonders.png</PackageIcon>
+    <RepositoryType>git</RepositoryType>
+    <UmbracoPackageId>Webwonders.Baseline.SEO</UmbracoPackageId>
+    <PackageTags>umbraco-marketplace,Umbraco,SEO,IndexNow,Bing</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Umbraco.Cms.Core" Version="[17.0.0,18.0.0)" />
+    <PackageReference Include="Umbraco.Cms.Web.Common" Version="[17.0.0,18.0.0)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="webwonders.png" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
